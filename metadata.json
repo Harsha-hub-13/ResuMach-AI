@@ -1,0 +1,5 @@
+{
+  "name": "ResuMatch AI",
+  "description": "A free, ATS-friendly resume builder powered by Gemini. Create professional, parsable resumes and optimize them for specific job descriptions instantly.",
+  "requestFramePermissions": []
+}
